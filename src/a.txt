@@ -1,0 +1,392 @@
+Animal added: ID=1, Name=Karl, Type=horse, Role=worker
+Animal added: ID=2, Name=Fred, Type=cow, Role=worker
+Animal added: ID=3, Name=Rosa, Type=dog, Role=worker
+Animal added: ID=4, Name=Emma, Type=pig, Role=propaganda
+Animal added: ID=5, Name=Leon, Type=sheep, Role=worker
+Bazi Shoro shod.
+Karl [1] >
+The future will be held on your shoulders!
+
+Fred [2] >
+The future will be held on your shoulders!
+
+Rosa [3] >
+The future will be held on your shoulders!
+
+Emma [4] >
+The rumor spread successfully. Result: true
+Leon [5] >
+The future will be held on your shoulders!
+
+=== Day 1 has ended ===
+
+Voting for the Political System Begins
+Karl [1] >
+Only vote command is allowed during political system voting.
+
+Karl [1] >
+Your vote registered successfully
+Fred [2] >
+Your vote registered successfully
+Rosa [3] >
+Your vote registered successfully
+Emma [4] >
+Your vote registered successfully
+Leon [5] >
+Your vote registered successfully
+
+Political system selected: communism
+The first governor is: Karl
+Karl [1] >
+You have to choose a sheriff today.
+
+Karl [1] >
+You have to choose a sheriff today.
+
+Karl [1] >
+You have to choose a sheriff today.
+
+Karl [1] >
+You have to choose a sheriff today.
+
+Karl [1] >
+You have to choose a sheriff today.
+
+Karl [1] >
+You have to choose a sheriff today.
+
+Karl [1] >
+Sheriff chosen: ID=4, Name=Emma
+Fred [2] >
+The future will be held on your shoulders!
+
+Rosa [3] >
+Only sheriff can set trade rate.
+Emma [4] >
+Only propaganda can spread rumors.
+Leon [5] >
+The future will be held on your shoulders!
+
+=== Day 2 has ended ===
+Karl [1] >
+The future will be held on your shoulders!
+
+Fred [2] >
+The future will be held on your shoulders!
+
+Rosa [3] >
+The future will be held on your shoulders!
+
+Emma [4] >
+------------------
+ID = 1
+Name = Karl
+Type = horse
+Role = governor
+
+Fullness = 62.4
+
+Rebellious = false
+Liar = false
+Corrupt = false
+Lazy = false
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 55.2
+horse = 100.0
+pig = 24.0
+sheep = 88.0
+cow = 100.0
+------------------
+ID = 2
+Name = Fred
+Type = cow
+Role = worker
+
+Fullness = 22.0
+
+Rebellious = false
+Liar = false
+Corrupt = false
+Lazy = false
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 55.2
+horse = 100.0
+pig = 24.0
+sheep = 88.0
+cow = 100.0
+------------------
+ID = 3
+Name = Rosa
+Type = dog
+Role = worker
+
+Fullness = 81.0
+
+Rebellious = false
+Liar = false
+Corrupt = false
+Lazy = false
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 95.2
+horse = 63.0
+pig = 64.0
+sheep = 48.0
+cow = 68.4
+------------------
+ID = 4
+Name = Emma
+Type = pig
+Role = sheriff
+
+Fullness = 100.0
+
+Rebellious = false
+Liar = false
+Corrupt = false
+Lazy = true
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 95.2
+horse = 63.0
+pig = 64.0
+sheep = 48.0
+cow = 68.4
+------------------
+ID = 5
+Name = Leon
+Type = sheep
+Role = worker
+
+Fullness = 48.0
+
+Rebellious = false
+Liar = false
+Corrupt = false
+Lazy = false
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 55.2
+horse = 100.0
+pig = 24.0
+sheep = 88.0
+cow = 100.0
+
+
+Emma [4] >
+Only workers can start a rebellion
+Leon [5] >
+Only propaganda can spread rumors.
+=== Day 3 has ended ===
+Karl [1] >
+The future will be held on your shoulders!
+
+Fred [2] >
+The future will be held on your shoulders!
+
+Rosa [3] >
+The future will be held on your shoulders!
+
+Emma [4] >
+The future will be held on your shoulders!
+
+Leon [5] >
+------------------
+ID = 1
+Name = Karl
+Type = horse
+Role = governor
+
+Fullness = 26.4
+
+Rebellious = false
+Liar = false
+Corrupt = false
+Lazy = false
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 64.2
+horse = 100.0
+pig = 34.0
+sheep = 88.0
+cow = 100.0
+------------------
+ID = 2
+Name = Fred
+Type = cow
+Role = worker
+
+Fullness = 9.5
+
+Rebellious = false
+Liar = false
+Corrupt = false
+Lazy = false
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 64.2
+horse = 100.0
+pig = 34.0
+sheep = 88.0
+cow = 100.0
+------------------
+ID = 3
+Name = Rosa
+Type = dog
+Role = worker
+
+Fullness = 73.5
+
+Rebellious = false
+Liar = false
+Corrupt = false
+Lazy = false
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 100.0
+horse = 93.0
+pig = 74.0
+sheep = 48.0
+cow = 74.4
+------------------
+ID = 4
+Name = Emma
+Type = pig
+Role = sheriff
+
+Fullness = 96.0
+
+Rebellious = true
+Liar = false
+Corrupt = false
+Lazy = true
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 100.0
+horse = 93.0
+pig = 74.0
+sheep = 48.0
+cow = 74.4
+------------------
+ID = 5
+Name = Leon
+Type = sheep
+Role = worker
+
+Fullness = 48.0
+
+Rebellious = false
+Liar = false
+Corrupt = false
+Lazy = false
+
+Political Opinions:
+democracy = 50.0
+communism = 50.0
+dictatorship = 50.0
+
+Type Opinions:
+dog = 64.2
+horse = 100.0
+pig = 34.0
+sheep = 88.0
+cow = 100.0
+
+
+Leon [5] >
+Only governor can change rules.
+=== Day 4 has ended ===
+Karl [1] >
+The future will be held on your shoulders!
+
+Fred [2] >
+You have died.
+Farewell, Fred.
+ID: 2
+Rosa [3] >
+The future will be held on your shoulders!
+
+Emma [4] >
+The future will be held on your shoulders!
+
+Leon [5] >
+The future will be held on your shoulders!
+
+=== Day 5 has ended ===
+Karl [1] >
+------------------
+Governments History
+------------------
+ID=1, Name=Karl, Party=communism, Started Day=1
+
+
+Karl [1] >
+The future will be held on your shoulders!
+
+Rosa [3] >
+The future will be held on your shoulders!
+
+Emma [4] >
+The future will be held on your shoulders!
+
+Leon [5] >
+The future will be held on your shoulders!
+
+=== Day 6 has ended ===
+Karl [1] >
+The farm bids you farewell Karl, 1
+Your rule has ended.
+All animals are equal...
+But Emma (ID: 4) is now more equal than others.
+Not enough animals to continue the game.
+Game over.
+Invalid command
+Invalid command
+

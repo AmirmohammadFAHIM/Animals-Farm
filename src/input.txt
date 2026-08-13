@@ -1,0 +1,217 @@
+add -n theHorse -t horse -r worker
+add -n theHorse -t horse -r worker
+add -n theDog -t dog -r worker
+add -n theCow -t cow -r worker
+add -n thePig -t pig -r propaganda
+start game
+show governors history
+work -h 30
+work -h 30
+show animals details
+work -h 0
+work -h 0
+work -h 0
+vote -t IR
+aaaaaaaaa
+vote -t dictatorship
+vote -t dictatorship
+vote -t communism
+vote -t democracy
+vote -t democracy
+vote governor -id 3
+aaaaaaaaaaaa
+vote governor -id 3
+vote governor -id 3
+vote governor -id 3
+vote governor -id 3
+work -h 15
+work -h 15
+choose a new sheriff -id aaaaaaa
+choose a new sheriff -id 4
+show governors history
+work -h 0
+spread rumor -t 4 -r corrupt
+rebel -n theHorse -t dictatorship
+work -h 0
+work -h 0
+work -h 0
+spread rumor -t 4 -r corrupt
+work -h 0
+work -h 0
+work -h 0
+work -h 0
+spread rumor -t 4 -r corrupt
+work -h 0
+work -h 0
+choose a new sheriff -id 5
+work -h 0
+work -h 0
+rebel -n theHorse -t dictatorship
+Back to main menu
+add -n HorseA -t horse -r     worker
+add -n HorseB -t horse -r propaganda
+add -n PigA -t pig -r worker
+add -n DogA -t dog -r worker
+add -n SheepA -t sheep -r propaganda
+add -n DogB -t dog -r propaganda
+add -n CowA -t cow -r propaganda
+add -n PigB -t pig -r propaganda
+add -n CowB -t cow -r worker
+add -n SheepB -t sheep -r worker
+start game
+show animals details
+work -h 2
+work -h 2
+show animals details
+work -h 50
+show animals details
+work -h 1
+work -h 1
+work -h 3
+work -h 2
+work -h 2
+work -h 2
+work -h 2
+vote -t dictatorship
+vote -t democracy
+vote -t communism
+vote -t dictatorship
+vote -t communism
+vote -t democracy
+vote -t dictatorship
+vote -t dictatorship
+vote -t democracy
+vote -t communism
+show animals details
+work -h 4
+spread rumor -t 3 -r lazy
+show animals details
+work -h 2
+work -h 2
+spread rumor -t 2 -r liar
+show animals details
+spread rumor -t 5 -r liar
+work -h 2
+show rules
+choose a new sheriff -id 3
+work -h 0
+work -h 2
+show animals details
+work -h 2
+spread rumor -t 2 -r lazy
+show animals details
+set trade rate -p 40
+spread rumor -t 2 -r lazy
+spread rumor -t 5 -r lazy
+spread rumor -t 7 -r liar
+show animals details
+work -h 2
+show rules
+change rule -from "No animal shall wear clothes." -to "shokhosh enemy dodge dad!"
+show rules
+work -h 20
+set trade rate -p 120
+show animals details
+work -h 20
+spread rumor -t 7 -r liar
+set trade rate -p 80
+spread rumor -t 3 -r corrupt
+spread rumor -t 3 -r corrupt
+show animals details
+work -h 2
+spread rumor -t 2 -r liar
+change rule -from "All animals are equal." -to "All animals are zirdast"
+show animals details
+work -h 2
+work -h 2
+show rules
+show animals details
+work -h 10
+spread rumor -t 1 -r lazy
+work -h 0
+work -h 2
+spread rumor -t 1 -r lazy
+spread rumor -t 5 -r liar
+spread rumor -t 8 -r rebellious
+work -h 250
+work -h 15
+work -h 2
+show governors history
+work -h 20
+show animals details
+spread rumor -t 3 -r rebellious
+show rules
+choose a new sheriff -id 4
+set trade rate -p 3
+spread rumor -t 4 -r corrupt
+spread rumor -t 4 -r corrupt
+spread rumor -t 4 -r corrupt
+show animals details
+rebel -n DogA -t communism
+work -h 250
+spread rumor -t 4 -r corrupt
+show rules
+change rule -from "No animal shall drink alcohol." -to   "No animal shall drink TEA!!!"
+work -h 20
+show animals details
+spread rumor -t 4 -r corrupt
+spread rumor -t 4 -r corrupt
+show animals details
+work -h 2
+rebel -n DogA -t communism
+show animals details
+spread rumor -t 9 -r rebellious
+show animals details
+work -h 30
+choose a new sheriff -id 9
+spread rumor -t 9 -r corrupt
+work -h 10
+work -h 2
+set trade rate -p 2
+show animals details
+spread rumor -t 9 -r corrupt
+work -h 40
+change rule -from "No animal shall drink TEA!!!" -to "All animals must drink TEA!!!"
+spread rumor -t 9 -r corrupt
+show animals details
+spread rumor -t 9 -r corrupt
+work -h 2
+work -h 2
+work -h 2
+rebel -n PigA -t democracy
+show animals details
+show governors history
+work -h 4
+spread rumor -t 3 -r rebellious
+work -h 4
+spread rumor -t 2 -r liar
+work -h 10
+work -h 4
+choose a new sheriff -id 2
+work -h 2
+spread rumor -t 2 -r corrupt
+show animals details
+work -h 2
+work -h 2
+set trade rate -p 100
+show rules
+change rule -from "All animals must drink TEA!!!" -to "HAHA"
+work -h 220
+work -h 2
+work -h 2
+work -h 2
+work -h 2
+work -h 250
+show animals details
+spread rumor -t 5 -r lazy
+work -h 2
+work -h 2
+choose a new sheriff -id 5
+work -h 2
+work -h 2
+work -h 2
+show rules
+show governors history
+show animals details
+work -h 250
+exit
